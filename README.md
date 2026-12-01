@@ -214,15 +214,15 @@ The following section presents visual previews of the platform and its analytica
 
 ### 9.1 Industry Dashboard
 
-![AEGIS Industry Dashboard](assets/screenshots/industry-dashboard.png)
+![AEGIS Industry Dashboard](assets/screenshots/industry-dashboard.jpeg)
 
 ### 9.2 Model Evaluation
 
-![AEGIS Model Evaluation](assets/screenshots/model-evaluation.png)
+![AEGIS Model Evaluation](assets/screenshots/model-evaluation.jpeg)
 
 ### 9.3 Application Interface
 
-![AEGIS Application](assets/screenshots/application-preview.png)
+![AEGIS Application](assets/screenshots/application-preview.jpeg)
 
 *Screenshots will be updated with the final application interface and project outputs.*
 
